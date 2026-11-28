@@ -13,6 +13,7 @@
 
 ```bash
 createdb lab3_db && psql -d lab3_db -f lab3.sql
+```
 
 ## Что умеет
 
